@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Uzima University</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e9f0f5;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            width: 450px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h3 {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 12px 0;
+        }
+
+        .options {
+            margin-bottom: 15px;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 8px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>UZIMA UNIVERSITY</h1>
+    <p>School of Computing & Information Technology</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Student Registration Form</h3>
+
+        <form>
+            <!-- REGISTRATION NUMBER -->
+            <label>Registration Number</label>
+            <input type="text" name="regno" placeholder="e.g. UZ/CS/001/25">
+
+            <label>First Name</label>
+            <input type="text" name="firstname">
+
+            <label>Last Name</label>
+            <input type="text" name="lastname">
+
+            <label>Password</label>
+            <input type="password" name="password">
+
+            <div class="options">
+                <strong>Age</strong><br>
+                <input type="radio" name="age"> Under 25<br>
+                <input type="radio" name="age"> 26–35<br>
+                <input type="radio" name="age"> 36–45<br>
+                <input type="radio" name="age"> Over 45
+            </div>
+
+            <div class="options">
+                <strong>Ethnicity</strong><br>
+                <input type="checkbox"> Kalenjin<br>
+                <input type="checkbox"> Kikuyu<br>
+                <input type="checkbox"> Somali<br>
+                <input type="checkbox"> Luhya<br>
+                <input type="checkbox"> Luo<br>
+                <input type="checkbox"> Swahili
+            </div>
+
+            <label>Upload File</label>
+            <input type="file">
+
+            <!-- SUBMIT & RESET BUTTONS -->
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
